@@ -1,0 +1,4 @@
+SHOW DATABASES;
+USE laravel;
+SHOW TABLES;
+SELECT * FROM users;
